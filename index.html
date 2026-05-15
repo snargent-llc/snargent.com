@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Snargent, LLC</title>
+    <meta name="description" content="Snargent, LLC — Built in Boston, MA." />
+    <link rel="icon" href="s_logo.png" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <img src="s_logo.png" alt="Snargent logo" class="logo" />
+      <h1>Snargent, LLC</h1>
+      <p class="contact">
+        <a href="mailto:hello@snargent.com">hello@snargent.com</a>
+      </p>
+      <p class="location">Built in Boston, MA</p>
+    </main>
+    <footer>
+      &copy; <span id="year"></span> Snargent, LLC
+    </footer>
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
