@@ -29,12 +29,16 @@ body {
 
 main {
   flex: 1;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
+  width: 100%;
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem 2rem;
+  line-height: 1.6;
+}
+
+header {
   text-align: center;
-  padding: 2rem;
+  margin-bottom: 3rem;
 }
 
 .logo {
@@ -48,30 +52,55 @@ h1 {
   font-weight: 600;
   color: var(--navy);
   letter-spacing: -0.01em;
-  margin: 0 0 1.25rem;
+  margin: 0 0 1rem;
 }
 
-.contact {
-  margin: 0.25rem 0;
-  font-size: 1rem;
+.lede {
+  margin: 0 auto;
+  max-width: 30em;
+  font-size: 1.1rem;
 }
 
-.contact a {
-  color: var(--navy);
-  text-decoration: none;
-  border-bottom: 1px solid transparent;
-  transition: border-color 0.15s ease;
+section {
+  margin-bottom: 2.5rem;
 }
 
-.contact a:hover,
-.contact a:focus {
-  border-bottom-color: var(--navy);
-}
-
-.location {
-  margin: 0.25rem 0;
+h2 {
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
   color: var(--muted);
-  font-size: 0.95rem;
+  margin: 0 0 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid #e3e3e3;
+}
+
+h3 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin: 0 0 0.4rem;
+}
+
+p {
+  margin: 0 0 0.75rem;
+}
+
+a {
+  color: var(--navy);
+}
+
+h3 a {
+  text-decoration: none;
+}
+
+a:hover,
+a:focus {
+  text-decoration: underline;
+}
+
+address {
+  font-style: normal;
 }
 
 footer {

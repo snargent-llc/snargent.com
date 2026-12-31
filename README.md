@@ -1,6 +1,6 @@
 # snargent.com
 
-Single-page static homepage for Snargent, LLC, served via GitHub Pages at https://snargent.com.
+Single-page static company page for Snargent, LLC (what we do, our products, contact and business address), served via GitHub Pages at https://snargent.com.
 
 ## Editing
 
